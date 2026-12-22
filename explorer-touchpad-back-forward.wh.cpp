@@ -2,8 +2,8 @@
 // @id              explorer-touchpad-back-forward
 // @name            Explorer Touchpad Back/Forward
 // @name:zh-CN      资源管理器触摸板前进后退
-// @description     Two-finger horizontal touchpad swipe Back/Forward for File Explorer with browser-like edge detection, history awareness, and native Fluent visual feedback.
-// @description:zh-CN 为 Windows 11/10 文件资源管理器提供类似现代浏览器的双指横向滑动前进/后退功能，支持列表边缘防误触、历史记录可用性判断与 Windows 11 原生风格跟手箭头动画。
+// @description     Swipe left or right with two fingers on a touchpad to go Back and Forward in File Explorer, with native visual feedback.
+// @description:zh-CN 在文件资源管理器中用触摸板双指左右滑动前进/后退，带原生风格箭头动画。
 // @version         1.0.0
 // @author          yzqb
 // @github          https://github.com/yzqb
@@ -59,7 +59,7 @@ Hover over (or focus) a File Explorer window and swipe horizontally with two fin
 - **贴近浏览器手感**：触发距离与方向判定手感与主流桌面浏览器保持一致。
 - **横向滚动防误触**：当文件夹存在横向滚动条且滑块未在尽头时，滑动会先正常滚动列表；松手后在边缘再次滑动才会触发前进/后退。
 - **自动判断历史记录**：兼容 Windows 11 多标签页；当当前标签页无法前进或后退时，不会弹出无效动画。
-- **原生视觉风格**：顺滑的圆形箭头跟手反馈，自动跟随系统浅色/深色模式与 Windows 主题色。
+- **原生视觉风格**：顺滑的圆形箭头动画，自动跟随系统浅色/深色模式与 Windows 主题色。
 - **不阻塞界面**：手势处理与动画均在后台独立线程运行，不影响文件资源管理器响应。
 
 ## 系统要求
