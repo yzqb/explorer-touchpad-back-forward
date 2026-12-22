@@ -41,8 +41,6 @@ Hover over (or focus) a File Explorer window and swipe horizontally with two fin
 
 一个 [Windhawk](https://windhawk.net/) 模组，使用 **Windows 精确式触摸板** 进行双指横向滑动，在文件资源管理器中实现类似现代浏览器的**前进**与**后退**导航体验。
 
-![返回动画演示](./demo-back.gif)
-
 ## 使用方法
 
 将鼠标悬停在（或聚焦于）文件资源管理器窗口上，用双指横向滑动：
