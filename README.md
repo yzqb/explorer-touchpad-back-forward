@@ -2,7 +2,7 @@
 
 A [Windhawk](https://windhawk.net/) mod that adds two-finger horizontal swipe **Back** and **Forward** navigation to Windows File Explorer on **Windows Precision Touchpads**, just like in modern web browsers.
 
-![Back navigation demo](./demo-back.gif)
+![Back navigation demo](assets/demo.gif)
 
 ## Usage
 

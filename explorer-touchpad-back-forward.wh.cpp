@@ -9,8 +9,8 @@
 // @github          https://github.com/yzqb
 // @include         explorer.exe
 // @architecture    x86-64
-// @architecture    arm64
 // @compilerOptions -lhid -lgdiplus -ldwmapi -lole32 -loleaut32 -luuid -luser32 -lgdi32 -ladvapi32
+// @license         MIT
 // ==/WindhawkMod==
 
 // ==WindhawkModReadme==
@@ -19,7 +19,7 @@
 
 Use two-finger horizontal swipes on a **Windows Precision Touchpad** to navigate **Back** and **Forward** in File Explorer, just like in modern web browsers.
 
-![Back navigation demo](https://raw.githubusercontent.com/yzqb/explorer-touchpad-back-forward/main/demo-back.gif)
+![Back navigation demo](https://raw.githubusercontent.com/yzqb/explorer-touchpad-back-forward/main/assets/demo.gif)
 
 ## Usage
 
